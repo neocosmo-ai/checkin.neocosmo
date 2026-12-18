@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<link rel="icon" href="data:,">
+<title>DenEast Year-End Party 2026</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,600;0,700;1,600&family=Be+Vietnam+Pro:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+/* Một thế giới thị giác duy nhất: đêm tiệc xanh đen, ánh vàng kim, đỏ DenEast. Bố cục: một cột hẹp cho điện thoại. */
+:root{--night:#0a0b26;--panel:#14163a;--line:#2c2f63;--gold:#f2c14e;--gold-soft:#ffe3a1;--red:#d0202e;--text:#f4f1ea;--muted:#a9abc9;--ok:#4fd18b;--err:#ff7a7a;
+--display:"Playfair Display",Georgia,serif;--body:"Be Vietnam Pro",system-ui,-apple-system,"Segoe UI",sans-serif;color-scheme:dark}
+*{box-sizing:border-box}
+html,body{margin:0;min-height:100%;background:var(--night);color:var(--text);font-family:var(--body);font-size:16px;line-height:1.5}
+body{background:radial-gradient(120% 60% at 50% 0%,#1b1d52 0%,var(--night) 60%) fixed var(--night)}
+h1,h2{font-family:var(--display);text-wrap:balance;margin:0}
+button,input{font:inherit}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+.wrap{max-width:480px;margin:0 auto;padding:0 16px 40px}
+.hero{margin:0 -16px;position:relative}
+.hero img{display:block;width:100%;height:auto;aspect-ratio:2/1;object-fit:cover}
+.hero::after{content:"";position:absolute;inset:auto 0 0 0;height:40%;background:linear-gradient(transparent,var(--night))}
+.meta{display:flex;justify-content:center;gap:10px;flex-wrap:wrap;margin:-6px 0 22px;font-size:13px;letter-spacing:.08em;text-transform:uppercase;color:var(--gold);font-weight:600;position:relative;z-index:1}
+.meta span+span::before{content:"·";margin-right:10px;color:var(--muted)}
+.card{background:linear-gradient(180deg,rgba(255,255,255,.04),rgba(255,255,255,.015));border:1px solid var(--line);border-radius:18px;padding:24px 20px;box-shadow:0 20px 50px -20px rgba(0,0,0,.6),inset 0 1px 0 rgba(242,193,78,.15)}
+.view{display:none}
+.view.on{display:block;animation:rise .45s ease both}
+@keyframes rise{from{opacity:.4;transform:translateY(8px)}to{opacity:1;transform:none}}
+</style>
+<main class="wrap">
+  <div class="hero"><img src="banner.jpg" width="1200" height="600" alt="DenEast Year-End Party 26, Ho Chi Minh City, 21.12.2026"></div>
+  <div class="meta"><span>Hồ Chí Minh</span><span>21.12.2026</span></div>
+
+  <style>
+  .card h2{font-size:28px;color:var(--gold-soft);margin-bottom:4px}
+  .lead{color:var(--muted);margin:0 0 20px;font-size:15px}
+  .field{display:grid;gap:6px;margin-bottom:16px}
+  .field label{font-weight:600;font-size:14px}
+  .field input{width:100%;padding:14px 14px;border-radius:12px;border:1px solid var(--line);background:#0d0f2e;color:var(--text);font-size:17px;outline:none;transition:border-color .15s,box-shadow .15s}
+  .field input::placeholder{color:#5f628f}
+  .field input:focus{border-color:var(--gold);box-shadow:0 0 0 3px rgba(242,193,78,.2)}
+  .field input[aria-invalid="true"]{border-color:var(--err)}
+  .hint{font-size:13px;color:var(--err);min-height:0}
+  .btn{width:100%;padding:15px;border:0;border-radius:12px;background:linear-gradient(180deg,#f7d277,#e0a934);color:#231a00;font-weight:700;font-size:17px;cursor:pointer;box-shadow:0 8px 24px -8px rgba(242,193,78,.6)}
+  .btn:hover{filter:brightness(1.05)}
+  .btn:focus-visible,.link:focus-visible{outline:3px solid var(--gold-soft);outline-offset:3px}
+  .btn[disabled]{opacity:.6;cursor:wait}
+  .formerr{margin:0 0 14px;padding:10px 12px;border-radius:10px;background:rgba(255,122,122,.1);border:1px solid rgba(255,122,122,.35);color:var(--err);font-size:14px}
+  .formerr:empty{display:none}
+  .note{font-size:12px;color:var(--muted);text-align:center;margin:14px 0 0}
+  </style>
+  <section id="v-form" class="view on card" aria-labelledby="t-form">
+    <h2 id="t-form">Đăng ký tham dự</h2>
+    <p class="lead">Điền thông tin để xác nhận tham gia Year-End Party 2026.</p>
+    <form id="reg" novalidate>
+      <div class="field"><label for="f-name">Họ và tên</label><input id="f-name" name="name" autocomplete="name" placeholder="VD: Nguyễn Văn An" required><span class="hint" id="h-name"></span></div>
+      <div class="field"><label for="f-dept">Bộ phận</label><input id="f-dept" name="dept" placeholder="VD: Kinh doanh" list="depts" required><span class="hint" id="h-dept"></span></div>
+      <datalist id="depts"><option value="Kinh doanh"><option value="Marketing"><option value="Kế toán"><option value="Nhân sự"><option value="Kho vận"><option value="IT"></datalist>
+      <div class="field"><label for="f-code">Mã số nhân viên</label><input id="f-code" name="code" placeholder="VD: DE0001" autocapitalize="characters" required><span class="hint" id="h-code"></span></div>
+      <p class="formerr" id="formerr" role="alert"></p>
+      <button class="btn" id="submit" type="submit">Gửi đăng ký</button>
+    </form>
+    <p class="note">Mỗi mã số nhân viên đăng ký một lần.</p>
+  </section>
+
+  <style>
+  .done{text-align:center}
+  .seal{width:84px;height:84px;margin:4px auto 16px;border-radius:50%;display:grid;place-items:center;background:radial-gradient(circle at 35% 30%,#ffe9b0,#e0a934 70%);box-shadow:0 0 0 6px rgba(242,193,78,.15),0 0 40px rgba(242,193,78,.45)}
+  .seal svg{width:40px;height:40px}
+  .done h2{font-size:30px;color:var(--gold-soft)}
+  .done .who{font-size:20px;font-weight:700;margin:14px 0 2px}
+  .done .sub{color:var(--muted);margin:0}
+  .ticket{margin:20px 0 6px;padding:14px;border:1px dashed rgba(242,193,78,.45);border-radius:12px;display:grid;grid-template-columns:1fr 1fr;gap:6px 12px;text-align:left;font-size:14px}
+  .ticket dt{color:var(--muted)}
+  .ticket dd{margin:0;font-weight:600;text-align:right;font-variant-numeric:tabular-nums}
+  .link{background:none;border:0;color:var(--gold);text-decoration:underline;cursor:pointer;margin-top:14px;font-size:14px}
+  </style>
+  <section id="v-done" class="view card done" aria-labelledby="t-done" aria-live="polite">
+    <div class="seal" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="#231a00" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></div>
+    <h2 id="t-done">Cảm ơn bạn đã tham gia!</h2>
+    <p class="who" id="d-name"></p>
+    <p class="sub" id="d-msg">Đăng ký thành công. Hẹn gặp bạn tại Year-End Party 2026.</p>
+    <dl class="ticket">
+      <dt>Bộ phận</dt><dd id="d-dept"></dd>
+      <dt>Mã nhân viên</dt><dd id="d-code"></dd>
+      <dt>Thời gian</dt><dd id="d-time"></dd>
+    </dl>
+  </section>
+
+  <p class="note" id="status"></p>
+</main>
+<script>
+// Link Web app của Google Apps Script (Deploy > New deployment > Web app). Dán vào giữa hai dấu ngoặc kép.
+const SCRIPT_URL = "";
+const $ = id => document.getElementById(id);
+
+function show(view){
+  for (const v of ["form","done"]) $("v-"+v).classList.toggle("on", v===view);
+  window.scrollTo({top:0,behavior:"smooth"});
+}
+const norm = s => s.trim().replace(/\s+/g," ");
+const codeKey = s => s.trim().toUpperCase().replace(/[^A-Z0-9_-]/g,"");
+const fmt = t => { const d = new Date(t); return isNaN(d) ? "" : d.toLocaleString("vi-VN",{hour:"2-digit",minute:"2-digit",day:"2-digit",month:"2-digit",year:"numeric"}); };
+function setErr(id,msg){ $("h-"+id).textContent = msg; $("f-"+id).setAttribute("aria-invalid", msg ? "true":"false"); }
+
+$("reg").addEventListener("submit", async e => {
+  e.preventDefault();
+  $("formerr").textContent = "";
+  const name = norm($("f-name").value), dept = norm($("f-dept").value), code = codeKey($("f-code").value);
+  setErr("name", name.length < 2 ? "Vui lòng nhập họ và tên." : "");
+  setErr("dept", !dept ? "Vui lòng nhập bộ phận." : "");
+  setErr("code", !code ? "Vui lòng nhập mã số nhân viên." : "");
+  if (name.length < 2 || !dept || !code) { document.querySelector('[aria-invalid="true"]')?.focus(); return; }
+  if (!SCRIPT_URL) { $("formerr").textContent = "Trang đang được cài đặt, chưa nhận đăng ký. Vui lòng thử lại sau."; return; }
+  const btn = $("submit"); btn.disabled = true; btn.textContent = "Đang gửi…";
+  const ctrl = new AbortController(), timer = setTimeout(() => ctrl.abort(), 20000);
+  try {
+    const res = await fetch(SCRIPT_URL, { method:"POST", headers:{"Content-Type":"text/plain;charset=utf-8"}, body: JSON.stringify({name, dept, code}), signal: ctrl.signal });
+    const r = await res.json();
+    if (r.status === "ok" || r.status === "duplicate") {
+      done(r, r.status === "duplicate");
+      $("reg").reset(); ["name","dept","code"].forEach(i=>setErr(i,""));
+    } else if (r.status === "invalid") {
+      $("formerr").textContent = "Thông tin chưa hợp lệ. Kiểm tra lại họ tên, bộ phận và mã số nhân viên.";
+    } else throw new Error("server");
+  } catch (err) {
+    $("formerr").textContent = err.name === "AbortError" ? "Mạng chậm, chưa gửi được. Vui lòng bấm Gửi lại." : "Gửi chưa được. Kiểm tra kết nối mạng rồi thử lại.";
+  } finally { clearTimeout(timer); btn.disabled = false; btn.textContent = "Gửi đăng ký"; }
+});
+
+function done(rec, dup){
+  $("d-name").textContent = rec.name;
+  $("d-dept").textContent = rec.dept;
+  $("d-code").textContent = rec.code;
+  $("d-time").textContent = fmt(rec.at);
+  $("d-msg").textContent = dup ? "Mã nhân viên này đã đăng ký trước đó. Hẹn gặp bạn tại Year-End Party 2026." : "Đăng ký thành công. Hẹn gặp bạn tại Year-End Party 2026.";
+  show("done");
+}
+</script>
+</body>
+</html>
